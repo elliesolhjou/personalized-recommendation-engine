@@ -32,12 +32,11 @@ pip install -r requirements.txt
 # Run pipeline
 python run_pipeline.py
 
-Results
+**Precision@K curve**  
+![precision-curve](images/precision_curve.png)
 
-Precision@K curve
-
-Recall@K curve
-
+**Recall@K curve**  
+![recall-curve](images/recall_curve.png)
 
 ## Tech Stack
 
